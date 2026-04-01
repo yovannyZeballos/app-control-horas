@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#1d4ed8"/>
+  <!-- Clock face -->
+  <circle cx="32" cy="32" r="20" stroke="white" stroke-width="3" fill="none"/>
+  <!-- Hour hand -->
+  <line x1="32" y1="32" x2="32" y2="18" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Minute hand -->
+  <line x1="32" y1="32" x2="42" y2="37" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Center dot -->
+  <circle cx="32" cy="32" r="2.5" fill="white"/>
+  <!-- Small check mark bottom-right (represents "control") -->
+  <circle cx="47" cy="47" r="9" fill="#22c55e"/>
+  <polyline points="42,47 46,51 52,43" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
